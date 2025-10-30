@@ -1,0 +1,234 @@
+{
+  "heading": "Combining Like Terms",
+  "topics": [
+    {
+      "heading": "Combining Like Terms",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Find the like-term pair in the expression:<br> 4xy + 3x² − 5xy + 2y²"],
+    "options": [
+      {"text": "4xy and 3x²"},
+      {"text": "4xy and −5xy"},
+      {"text": "3x² and 2y²"},
+      {"text": "−5xy and 2y²"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which term is not like the others? <br>Terms: 7ab, −2ab, ab, 3a²b"],
+    "options": [
+      {"text": "7ab"},
+      {"text": "−2ab"},
+      {"text": "ab"},
+      {"text": "3a²b"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["Simplify and state number of terms: <br>Expression: 4x + 3 − 2x + 1"],
+    "options": [
+      {"text": "2 terms"},
+      {"text": "3 terms"},
+      {"text": "4 terms"},
+      {"text": "1 term"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["What is the simplified form of:<br> 5x + 4x − 2x + 3"],
+    "options": [
+      {"text": "11x + 3"},
+      {"text": "7x + 3"},
+      {"text": "8x + 3"},
+      {"text": "9x + 3"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Hira and Anaya simplify this expression: 2x − x + 6 − 3.<br> Hira says: “It becomes 1 term.”<br> Anaya says: “It becomes 2 terms.” Who is correct?"],
+    "options": [
+      {"text": "Only Hira"},
+      {"text": "Only Anaya"},
+      {"text": "Both are correct"},
+      {"text": "Neither is correct"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which is the simplified form of the expression:<br> 4x + 3 + x − 2"],
+    "options": [
+      {"text": "5x + 1"},
+      {"text": "3x + 5"},
+      {"text": "4x + x + 1"},
+      {"text": "5x + 5"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Simplify: 6x + 5 − x − 4"],
+    "options": [
+      {"text": "5x + 3"},
+      {"text": "6x − 1 − x + 4"},
+      {"text": "5x + 1"},
+      {"text": "6x − x − 1 + 4"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["Simplify: 4x − 8 + 3x"],
+    "options": [
+      {"text": "7x − 8"},
+      {"text": "x + 8"},
+      {"text": "4x − 8 + 3x"},
+      {"text": "7x + 8"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["What is the constant term after simplifying the following expression?<br> 12x + 28 − 8x + 4"],
+    "options": [
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "4"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["Simplify the expression: 9x + 12 − 5x − 8. <br>The coefficient of x after simplification is:"],
+    "options": [
+      {"text": "4"},
+      {"text": "0"},
+      {"text": "x"},
+      {"text": "1"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["The pair of like terms in this expression is:<br> 9m²n − 3mn² + 4m²n + 6n²m"],
+    "options": [
+      {"text": "9m²n and 4m²n"},
+      {"text": "−3mn² and 6n²m"},
+      {"text": "9m²n and 6n²m"},
+      {"text": "Both A and B"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["In the polynomial 6p²q − 5pq² + 2p²q + 8pq, which pair are like terms?"],
+    "options": [
+      {"text": "6p²q and 2p²q"},
+      {"text": "−5pq² and 6p²q"},
+      {"text": "2p²q and 8pq"},
+      {"text": "6p²q and 8pq"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["Which of the following term is not like the others?<br> Term set: 4a²b, −7a²b, a²b, 2ab²"],
+    "options": [
+      {"text": "4a²b"},
+      {"text": "−7a²b"},
+      {"text": "a²b"},
+      {"text": "2ab²"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": ["How many pairs of like terms are in this expression?<br> 5cd² + 4c²d − 3cd² + 7c²d"],
+    "options": [
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "0"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["How many like-term pairs are in this expression? <br>2m²n − 4mn² + 5mn − 3m"],
+    "options": [
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "0"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": ["How many pairs of like terms are there in this expression? <br>3pq − 2pq² + 5pq − 6p²q"],
+    "options": [
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "0"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": ["Combine the like terms in:<br> 2y² + 5y − 3y + 6"],
+    "options": [
+      {"text": "2y² + 8y + 6"},
+      {"text": "2y² + 2y + 6"},
+      {"text": "2y² + y + 6"},
+      {"text": "y² + 2y + 6"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["Combine the like terms in:<br> p + 6q − 4q + 7 − 2"],
+    "options": [
+      {"text": "p + 10q + 9"},
+      {"text": "p + 2q + 5"},
+      {"text": "p + 2q + 6"},
+      {"text": "p + 2q + 7"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Simplify: 8y − 5 + 3y − 2 + y.<br> What is the coefficient of y after simplification?"],
+    "options": [
+      {"text": "12"},
+      {"text": "11"},
+      {"text": "10"},
+      {"text": "9"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": ["Simplify: 4m + 9n + 7m + 2n.<br> What is the coefficient of m after simplification?"],
+    "options": [
+      {"text": "−3"},
+      {"text": "3"},
+      {"text": "11"},
+      {"text": "−11"}
+    ],
+    "answer": 2
+  }
+]
+
+
+
+
+    }
+  ]
+}
